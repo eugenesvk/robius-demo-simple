@@ -7,7 +7,11 @@ description = "Simple demo of using Robius platform abstraction crates from a Ma
 license = "MIT OR Apache-2.0"
 
 [dependencies]
-makepad-widgets = { git = "https://github.com/makepad/makepad", branch = "dev" }
+# makepad-widgets = { git = "https://github.com/makepad/makepad", branch="dev", rev="30df081776114f89f0b60bbd4306d7e635c0a3f1"}
+# pre v2
+# makepad-widgets = { git = "https://github.com/makepad/makepad", rev="30df081776114f89f0b60bbd4306d7e635c0a3f1"}
+# pre AI craze fixup / Fix bug in weighted fills
+makepad-widgets = { git = "https://github.com/makepad/makepad", rev="0e77401bbcf15a960abfc95ea5b1c6bacf92379a"}
 
 ## Including this crate automatically configures all `robius-*` crates to work with Makepad.
 robius-use-makepad = "0.1.1"
